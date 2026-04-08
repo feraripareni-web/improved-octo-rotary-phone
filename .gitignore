@@ -1,0 +1,13 @@
+.DS_Store
+node_modules
+.next
+out
+dist
+.env
+.env.local
+*.db
+agent/.venv
+contracts/cache
+contracts/out
+contracts/broadcast
+contracts/deployments/*.json
